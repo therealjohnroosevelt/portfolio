@@ -10,6 +10,7 @@ This repository is structured to support multiple independent projects over time
 |---------|-------------|--------|
 | [InfraAI Assistant](./projects/infraai-assistant/) | AI-assisted infrastructure runbook and incident summarizer | Functional |
 | [Public Tech Footprint](./projects/public-tech-footprint/) | Repeatable method for mapping an organization’s public technology posture from open sources | Ready |
+| [M365 / Entra / Intune Scripts](./projects/m365-entra-scripts/) | Comprehensive collection of primarily read-only PowerShell reporting and inventory scripts for Entra ID, Intune, Microsoft 365, and Active Directory | In progress |
 
 ## Structure
 
@@ -18,7 +19,8 @@ portfolio/
 ├── README.md
 ├── projects/
 │   ├── infraai-assistant/
-│   └── public-tech-footprint/
+│   ├── public-tech-footprint/
+│   └── m365-entra-scripts/
 └── .gitignore
 ```
 
